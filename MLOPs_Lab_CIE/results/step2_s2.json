@@ -1,0 +1,13 @@
+{
+    "search_type": "grid",
+    "n_folds": 5,
+    "total_trials": 18,
+    "best_params": {
+        "max_depth": 5,
+        "min_samples_split": 5,
+        "n_estimators": 200
+    },
+    "best_mae": 22.223929033035926,
+    "best_cv_mae": 28.548935947174545,
+    "parent_run_name": "tuning-streamcast"
+}

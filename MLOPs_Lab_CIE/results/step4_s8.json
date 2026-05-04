@@ -1,0 +1,11 @@
+{
+    "original_data_rows": 25,
+    "new_data_rows": 20,
+    "combined_data_rows": 45,
+    "champion_mae": 18.213930758446175,
+    "retrained_mae": 18.243170792100884,
+    "improvement": -0.029240033654708952,
+    "min_improvement_threshold": 0.5,
+    "action": "kept_champion",
+    "comparison_metric": "mae"
+}

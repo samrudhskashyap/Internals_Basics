@@ -1,0 +1,20 @@
+{
+    "experiment_name": "streamcast-watch-time-min",
+    "models": [
+        {
+            "name": "RandomForest",
+            "mae": 27.52247999999998,
+            "rmse": 32.14312745387416,
+            "r2": -0.9508596853418094
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 18.609823750528648,
+            "rmse": 24.101676635145136,
+            "r2": -0.0968425356668865
+        }
+    ],
+    "best_model": "GradientBoosting",
+    "best_metric_name": "rmse",
+    "best_metric_value": 24.101676635145136
+}
